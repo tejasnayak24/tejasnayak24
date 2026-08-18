@@ -48,9 +48,11 @@
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=tejasnayak24&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=tejasnayak24&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="180" src="https://streak-stats.demolab.com/?user=tejasnayak24&theme=tokyonight&hide_border=true"/>
 
