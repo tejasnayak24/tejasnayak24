@@ -30,10 +30,6 @@
 <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
 </a>
 
-<a href="https://github.com/tejasnayak24">
-<img src="https://skillicons.dev/icons?i=github" width="45"/>
-</a>
-
 <a href="https://reddit.com/user/ViolinistPure5981">
 <img src="https://cdn.simpleicons.org/reddit/FF4500" width="45"/>
 </a>
